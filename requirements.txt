@@ -1,0 +1,4 @@
+streamlit
+supabase
+python-pptx
+pypdf
